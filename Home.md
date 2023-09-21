@@ -11,3 +11,4 @@ https://gist.github.com/gilbertalgordo
 [![OSSAR](https://github.com/gilbertalgordo/workbox/actions/workflows/ossar.yml/badge.svg)](https://github.com/gilbertalgordo/workbox/actions/workflows/ossar.yml)
 [![CodeQL](https://github.com/gilbertalgordo/workbox/actions/workflows/codeql.yml/badge.svg)](https://github.com/gilbertalgordo/workbox/actions/workflows/codeql.yml)
 [![Microsoft Defender For Devops](https://github.com/gilbertalgordo/workbox/actions/workflows/defender-for-devops.yml/badge.svg)](https://github.com/gilbertalgordo/workbox/actions/workflows/defender-for-devops.yml)
+[![CodeQL](https://github.com/gilbertalgordo/workbox/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/gilbertalgordo/workbox/actions/workflows/github-code-scanning/codeql)
