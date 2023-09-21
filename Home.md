@@ -9,3 +9,4 @@ https://gist.github.com/gilbertalgordo
 [![Build and Deploy to GKE](https://github.com/gilbertalgordo/workbox/actions/workflows/google.yml/badge.svg)](https://github.com/gilbertalgordo/workbox/actions/workflows/google.yml)
 [![pages-build-deployment](https://github.com/gilbertalgordo/workbox/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/gilbertalgordo/workbox/actions/workflows/pages/pages-build-deployment)
 [![OSSAR](https://github.com/gilbertalgordo/workbox/actions/workflows/ossar.yml/badge.svg)](https://github.com/gilbertalgordo/workbox/actions/workflows/ossar.yml)
+[![CodeQL](https://github.com/gilbertalgordo/workbox/actions/workflows/codeql.yml/badge.svg)](https://github.com/gilbertalgordo/workbox/actions/workflows/codeql.yml)
