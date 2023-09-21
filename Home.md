@@ -8,3 +8,4 @@ https://gist.github.com/gilbertalgordo
 [![PSScriptAnalyzer](https://github.com/gilbertalgordo/workbox/actions/workflows/powershell.yml/badge.svg)](https://github.com/gilbertalgordo/workbox/actions/workflows/powershell.yml)
 [![Build and Deploy to GKE](https://github.com/gilbertalgordo/workbox/actions/workflows/google.yml/badge.svg)](https://github.com/gilbertalgordo/workbox/actions/workflows/google.yml)
 [![pages-build-deployment](https://github.com/gilbertalgordo/workbox/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/gilbertalgordo/workbox/actions/workflows/pages/pages-build-deployment)
+[![OSSAR](https://github.com/gilbertalgordo/workbox/actions/workflows/ossar.yml/badge.svg)](https://github.com/gilbertalgordo/workbox/actions/workflows/ossar.yml)
